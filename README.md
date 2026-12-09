@@ -1,6 +1,6 @@
 # AI Control Layer - Who Let the Prompts Out?
 
-> **My role: team lead.** Hackathon project built by a team of six. I committed from my other GitHub account, [Mikele-Kochas](https://github.com/Mikele-Kochas). Original repository: [mszandala/Commit-final_FINAL_5_fixed-1-](https://github.com/mszandala/Commit-final_FINAL_5_fixed-1-).
+> **My role: team lead.** Built by a team of six at HackYeah 2026 for the Goldman Sachs AI Safety Layer challenge. I committed from my other GitHub account, [Mikele-Kochas](https://github.com/Mikele-Kochas). Original repository: [mszandala/Commit-final_FINAL_5_fixed-1-](https://github.com/mszandala/Commit-final_FINAL_5_fixed-1-).
 
 Demo live on: [https://ai-control-layer-ui.onrender.com/
 ](https://ai-control-layer-ui.onrender.com/)
